@@ -1,0 +1,11 @@
+{
+  "yapi_url": "https://yapi.company.com",
+  "token": "<your_yapi_token>",
+  "project_id": 123,
+  "app": "myproj.main:app",
+  "import_type": "openapi",
+  "merge": "merge",
+  "server_url": "https://api.company.com"
+}
+
+
